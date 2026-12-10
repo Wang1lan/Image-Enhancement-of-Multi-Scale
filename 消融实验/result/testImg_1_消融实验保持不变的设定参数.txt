@@ -1,0 +1,23 @@
+imgPath = D:\Endoscope\图像增强-多尺度\testImg\testImg_1.jpg
+
+% 带通参数顺序：[半径, sigmaHighFreq, sigmaLowFreq]
+bpMid = [7 0.34999999999999998 0.14999999999999999]
+bpFine = [4 0.55000000000000004 0.29999999999999999]
+
+% 映射参数顺序：[g0, g_inf, B, T1, T2, p]
+C_mid = [1 0.10000000000000001 2 0.0040000000000000001 0.025000000000000001 1]
+C_fine = [0.14999999999999999 0.10000000000000001 3 0.0030000000000000001 0.0089999999999999993 2]
+
+% 增益倍数
+MidGain = 1
+FineGain = 1
+
+% 自适应权重矩阵参数
+inputMax = 1
+GLow = 0.0019607843137254902
+GHigh = 0.0047733333333333308
+Wmin = 0.14999999999999999
+mappingType = linear
+mappingGamma = 2
+weightSmoothSize = 7
+weightPadding = replicate
