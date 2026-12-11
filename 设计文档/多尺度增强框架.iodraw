@@ -1,24 +1,11 @@
-<mxfile host="www.iodraw.com" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0" version="24.7.17">
+<mxfile host="www.iodraw.com" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0" version="24.7.17">
   <diagram name="第 1 页" id="eVjn2Bc_FO5rB8Ehh8RO">
-    <mxGraphModel dx="1426" dy="757" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1654" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="1666" dy="757" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1654" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="XnxIiBgito3qmY0Qb-sE-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="NLqu1S1y9j5WatNbSoSm-1" target="XnxIiBgito3qmY0Qb-sE-1" edge="1">
+        <mxCell id="bTKGz0qKDhBuoBqksSaj-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.75;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="NLqu1S1y9j5WatNbSoSm-1" target="XnxIiBgito3qmY0Qb-sE-2">
           <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="XnxIiBgito3qmY0Qb-sE-19" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="NLqu1S1y9j5WatNbSoSm-1" target="XnxIiBgito3qmY0Qb-sE-3" edge="1">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="XnxIiBgito3qmY0Qb-sE-20" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="NLqu1S1y9j5WatNbSoSm-1" target="XnxIiBgito3qmY0Qb-sE-2" edge="1">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="XnxIiBgito3qmY0Qb-sE-45" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="NLqu1S1y9j5WatNbSoSm-1" target="XnxIiBgito3qmY0Qb-sE-39" edge="1">
-          <mxGeometry relative="1" as="geometry">
-            <Array as="points">
-              <mxPoint x="220" y="641" />
-            </Array>
-          </mxGeometry>
         </mxCell>
         <mxCell id="NLqu1S1y9j5WatNbSoSm-1" value="&lt;b&gt;input（Y通道）&lt;/b&gt;" style="whiteSpace=wrap;html=1;" parent="1" vertex="1">
           <mxGeometry x="160" y="261" width="120" height="60" as="geometry" />
@@ -43,7 +30,7 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="XnxIiBgito3qmY0Qb-sE-2" value="自适应权重矩阵" style="whiteSpace=wrap;html=1;" parent="1" vertex="1">
-          <mxGeometry x="400" y="381" width="120" height="60" as="geometry" />
+          <mxGeometry x="400" y="382" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="XnxIiBgito3qmY0Qb-sE-22" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="XnxIiBgito3qmY0Qb-sE-3" target="XnxIiBgito3qmY0Qb-sE-21" edge="1">
           <mxGeometry relative="1" as="geometry" />
@@ -180,40 +167,54 @@
             <mxPoint as="offset" />
           </mxGeometry>
         </mxCell>
+        <mxCell id="bTKGz0qKDhBuoBqksSaj-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="XnxIiBgito3qmY0Qb-sE-53" target="XnxIiBgito3qmY0Qb-sE-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="bTKGz0qKDhBuoBqksSaj-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.25;entryDx=0;entryDy=0;" edge="1" parent="1" source="XnxIiBgito3qmY0Qb-sE-53" target="XnxIiBgito3qmY0Qb-sE-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="bTKGz0qKDhBuoBqksSaj-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="XnxIiBgito3qmY0Qb-sE-53" target="XnxIiBgito3qmY0Qb-sE-39">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="120" y="179" />
+              <mxPoint x="120" y="641" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
         <mxCell id="XnxIiBgito3qmY0Qb-sE-53" value="RawRGB" style="whiteSpace=wrap;html=1;" parent="1" vertex="1">
           <mxGeometry x="160" y="148.5" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="XnxIiBgito3qmY0Qb-sE-55" value="EnhRGB" style="whiteSpace=wrap;html=1;" parent="1" vertex="1">
           <mxGeometry x="761.5" y="699.5" width="120" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="s3-mA1ZvnyixR3qPWgRG-1" value="" style="group" vertex="1" connectable="0" parent="1">
+        <mxCell id="s3-mA1ZvnyixR3qPWgRG-1" value="" style="group" parent="1" vertex="1" connectable="0">
           <mxGeometry x="1140" y="23" width="320" height="430" as="geometry" />
         </mxCell>
-        <mxCell id="s3-mA1ZvnyixR3qPWgRG-2" value="" style="endArrow=none;dashed=1;html=1;strokeWidth=2;rounded=0;strokeColor=#FF0808;fontFamily=Helvetica;" edge="1" parent="s3-mA1ZvnyixR3qPWgRG-1">
+        <mxCell id="s3-mA1ZvnyixR3qPWgRG-2" value="" style="endArrow=none;dashed=1;html=1;strokeWidth=2;rounded=0;strokeColor=#FF0808;fontFamily=Helvetica;" parent="s3-mA1ZvnyixR3qPWgRG-1" edge="1">
           <mxGeometry width="50" height="50" relative="1" as="geometry">
             <mxPoint as="sourcePoint" />
             <mxPoint x="320" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="s3-mA1ZvnyixR3qPWgRG-3" value="" style="endArrow=none;dashed=1;html=1;strokeWidth=2;rounded=0;strokeColor=#FF0808;fontFamily=Helvetica;" edge="1" parent="s3-mA1ZvnyixR3qPWgRG-1">
+        <mxCell id="s3-mA1ZvnyixR3qPWgRG-3" value="" style="endArrow=none;dashed=1;html=1;strokeWidth=2;rounded=0;strokeColor=#FF0808;fontFamily=Helvetica;" parent="s3-mA1ZvnyixR3qPWgRG-1" edge="1">
           <mxGeometry width="50" height="50" relative="1" as="geometry">
             <mxPoint as="sourcePoint" />
             <mxPoint y="429.99999999999994" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="s3-mA1ZvnyixR3qPWgRG-4" value="" style="endArrow=none;dashed=1;html=1;strokeWidth=2;rounded=0;strokeColor=#FF0808;fontFamily=Helvetica;" edge="1" parent="s3-mA1ZvnyixR3qPWgRG-1">
+        <mxCell id="s3-mA1ZvnyixR3qPWgRG-4" value="" style="endArrow=none;dashed=1;html=1;strokeWidth=2;rounded=0;strokeColor=#FF0808;fontFamily=Helvetica;" parent="s3-mA1ZvnyixR3qPWgRG-1" edge="1">
           <mxGeometry width="50" height="50" relative="1" as="geometry">
             <mxPoint x="320" y="408.49999999999994" as="sourcePoint" />
             <mxPoint x="320" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="s3-mA1ZvnyixR3qPWgRG-5" value="" style="endArrow=none;dashed=1;html=1;strokeWidth=2;rounded=0;strokeColor=#FF0808;fontFamily=Helvetica;" edge="1" parent="s3-mA1ZvnyixR3qPWgRG-1">
+        <mxCell id="s3-mA1ZvnyixR3qPWgRG-5" value="" style="endArrow=none;dashed=1;html=1;strokeWidth=2;rounded=0;strokeColor=#FF0808;fontFamily=Helvetica;" parent="s3-mA1ZvnyixR3qPWgRG-1" edge="1">
           <mxGeometry width="50" height="50" relative="1" as="geometry">
             <mxPoint x="2" y="419.24999999999994" as="sourcePoint" />
             <mxPoint x="320" y="419.24999999999994" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="s3-mA1ZvnyixR3qPWgRG-6" value="&lt;font color=&quot;#ff0808&quot;&gt;可省略，直接可由前面得曲线&lt;/font&gt;&lt;div&gt;&lt;font color=&quot;#ff0808&quot;&gt;根据细节幅值映射出增益倍数&lt;/font&gt;&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="s3-mA1ZvnyixR3qPWgRG-1">
+        <mxCell id="s3-mA1ZvnyixR3qPWgRG-6" value="&lt;font color=&quot;#ff0808&quot;&gt;可省略，直接可由前面得曲线&lt;/font&gt;&lt;div&gt;&lt;font color=&quot;#ff0808&quot;&gt;根据细节幅值映射出增益倍数&lt;/font&gt;&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="s3-mA1ZvnyixR3qPWgRG-1" vertex="1">
           <mxGeometry x="130" y="37" width="180" height="40" as="geometry" />
         </mxCell>
       </root>
