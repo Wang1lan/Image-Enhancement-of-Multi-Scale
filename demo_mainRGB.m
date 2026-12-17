@@ -5,7 +5,7 @@ close all;
 %% RGB 多尺度带通增强：逐通道提取细节，纹理共用原始 Y 权重
 projectDir = fileparts(mfilename('fullpath'));
 addpath(fullfile(projectDir, 'functions'));
-imgPath = fullfile(projectDir, 'testImg', 'texture_2_far.jpg');
+imgPath = fullfile(projectDir, 'testImg', 'testImg_1.jpg');
 saveResult = true;  % 保存增强 PNG 和同名参数 TXT
 
 % 与本地 demo_main.m 等参数对照。带通参数为 [半径, sigmaHighFreq, sigmaLowFreq]。
@@ -25,11 +25,9 @@ C_fine = [0.15, 0.1, 3.0, 0.003, 0.009, 2];
 
 % 原始 BT.709 Y 梯度门限（COMEN）
 % testImg_1
-% GLow  = 0.0019607843137254902;
-% GHigh = 0.0047733333333333308;
-% texture_2_far
-GLow = 0.0048968627;
-GHigh = 0.0107843137;
+GLow  = 0.0019607843137254902;
+GHigh = 0.0047733333333333308;
+
 
 % Olympus 备用门限 OlymTestImg_1.jpg
 % GLow  = 0.0029411764705882387;
@@ -136,7 +134,7 @@ nexttile; imshow(W, [0 1]);  title('均值平滑后权重');
 
 %% 可选保存增强 PNG 和同名 UTF-8 参数 TXT
 if saveResult
-    outputDir = fullfile(projectDir, 'result', 'main_rgb');
+    outputDir = fullfile(projectDir, 'result', 'main_rgb', 'texture_3');
     if ~isfolder(outputDir)
         mkdir(outputDir);
     end
