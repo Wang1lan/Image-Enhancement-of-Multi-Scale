@@ -1,0 +1,78 @@
+demo_mainRGB V2 / 2026-12-17 / RGB12
+imgPath = D:\Endoscope\图像增强-多尺度\testImg\testImg_1.jpg
+RGB12 size [H W C] = [1080 1428 3]
+RGB8 input expansion = RN(4095 * RGB8 / 255)
+processingDomain = RGB, weightMode = sharedY, padding = replicate
+bpMid = [5 0.35 0.15], bpFine = [3 0.55 0.3]
+C_mid = [1 0.10000000000000001 2 0.0040000000000000001 0.025000000000000001 1]
+C_fine = [0.14999999999999999 0.10000000000000001 3 0.0030000000000000001 0.0089999999999999993 2]
+MidGain, FineGain = [2.5 3.5]
+GLow, GHigh = [0.0019607843137254902 0.0057733333333333308]
+Wmin = 0.15, linear, 7x7, clipMax = 8191/8192
+S = [2066281 231896], F = [21 18], shift = [14 11]
+Qmax = [516444 463679], Ek = [0.0132856798976356 0.0251445907048292]
+ROM = Mid/Fine 480x27, y0[26:10], dy[9:0], compensated F7
+MidGain2 FineGain2 L H K shiftCode = [5 7 20074 59104 122170 1]
+belowZeroPct [R G B] = [2.567110177 2.372458243 2.417328042]
+aboveClipMaxPct [R G B] = [0.583826123 0.5051094512 0.5330558149]
+aboveOnePct [R G B] = [0.5835019193 0.5050446104 0.5327964519]
+saveIntermediates = true
+Error = double(out12) - 4095 * EnhRGB_float, in memory, before PNG
+MaxAbs = 0.575495093652, MAE = 0.218022094297, RMSE = 0.270733041053 LSB
+NumGE1 = 0, Passed = 1
+Worst pixel (row, column, channel are 1-based)
+{
+  "maxAbs": 0.57549509365208,
+  "row": 304,
+  "column": 1013,
+  "channel": 2,
+  "out12": 2229,
+  "ref12": 2229.5754950936521,
+  "errorLSB": -0.57549509365208,
+  "fixed": {
+    "PM": 25980,
+    "PF": 14539,
+    "FT": 1817,
+    "Pweight": 58732708,
+    "Base8": 556412,
+    "Pre20": 2337796260,
+    "Clip20": 2337796260,
+    "out12": 2229,
+    "X12": 2072,
+    "AccMid": 46930152,
+    "AccFine": 2929662,
+    "MidIndex": 2864,
+    "FineIndex": 1430,
+    "MidD_q7": 5196,
+    "FineD_q7": 2077,
+    "Y625": 1352410,
+    "P": -155737,
+    "Q": 27112,
+    "J": 155737,
+    "Jc": 155737,
+    "Z": 0,
+    "U0": 0,
+    "S7": 0,
+    "S49": 14203,
+    "U15": 444,
+    "Wq": 32324
+  },
+  "float": {
+    "img": 0.505982905982906,
+    "Y": 0.52841406593406592,
+    "MidLayer": 0.0055463748107699032,
+    "FineLayer": 0.0030851314757457493,
+    "MidD": 0.0099146227549182665,
+    "FineD": 0.00396612411398506,
+    "Gx": -0.0062820512820512958,
+    "Gy": -0.0089303540903541284,
+    "G": 0.015212405372405424,
+    "W0": 1,
+    "W": 0.98645551324196179,
+    "MidD_enh": 0.024786556887295665,
+    "Fine_enh_temp": 0.01388143439894771,
+    "Fine_enh": 0.013693417494548586,
+    "RGB_pre": 0.54446288036475021,
+    "EnhRGB": 0.54446288036475021
+  }
+}
